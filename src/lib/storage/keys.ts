@@ -1,0 +1,7 @@
+export const STORAGE_KEYS = {
+  patients: 'physiolog_patients',
+  treatments: (patientId: string) => `physiolog_treatments_${patientId}`,
+  evaluations: (patientId: string) => `physiolog_evaluations_${patientId}`,
+  exerciseFavorites: 'physiolog_exercises_favorites',
+  graphSettings: (patientId: string) => `physiolog_graph_settings_${patientId}`,
+} as const
